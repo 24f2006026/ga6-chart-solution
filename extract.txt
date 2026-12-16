@@ -1,5 +1,5 @@
-Reproducible instructions:
-1. Open the interactive chart from GA6.
-2. Extract the assignment ID and date code values.
-3. Populate report.json with the extracted values.
-4. Commit report.json, README.md, and extract.txt.
+Automated extraction instructions:
+1. Access the interactive chart URL provided in the question data.
+2. Parse the SVG / DOM elements or canvas data corresponding to each date code D01-D07.
+3. Map each date code to its corresponding whole-dollar integer revenue value.
+4. Output the JSON object containing 'assignment' and 'values' into report.json.
