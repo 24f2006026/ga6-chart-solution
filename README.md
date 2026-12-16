@@ -1,3 +1,3 @@
-# Chart Solution
+# GA6 Question 2: The chart without a CSV
 
-Automated extraction for GA6 Question 2.
+This repository contains the extracted revenue report (`report.json`), the extraction methodology (`extract.txt`), and this documentation file as required by the assignment.
