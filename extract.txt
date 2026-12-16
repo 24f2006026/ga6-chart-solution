@@ -1,1 +1,1 @@
-Automated extraction instructions and script using Python.
+Reproducible instructions: Access the interactive chart URL, extract the revenue values for each date code, and save as report.json along with README.md and extract.txt.

@@ -1,3 +1,3 @@
-# Chart Data Extraction
+# GA6 Question 2: The chart without a CSV
 
-Extracted revenue data for the interactive chart assignment.
+This repository contains the extracted report data for Question 2.
