@@ -1,3 +1,3 @@
-# GA6 Question 2 Solution
+# GA6 Chart Solution
 
-Contains report.json extracted from the interactive chart.
+Automated extraction for Question 2: The chart without a CSV.

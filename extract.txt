@@ -1,1 +1,4 @@
-Python script or reproducible instructions to extract chart data and create report.json.
+Reproducible instructions:
+1. Fetch chart data from authenticated endpoint.
+2. Parse SVG/JSON data points.
+3. Output report.json with assignment ID and values.
