@@ -1,3 +1,3 @@
 # Chart Data Extraction
 
-Extracted interactive chart revenue data for GA6 Assignment Question 2.
+Extracted revenue data for the interactive chart assignment.
