@@ -1,1 +1,4 @@
-Python script or reproducible instructions to fetch the interactive chart data, parse the values into whole-dollar integers, and export the required report.json format.
+Reproducible agent instructions:
+1. Fetch interactive chart data or render headless browser to inspect SVG / canvas.
+2. Parse date codes and corresponding revenue values.
+3. Output formatted JSON to report.json.
