@@ -1,1 +1,1 @@
-Reproducible instructions: Access the interactive chart URL, extract the revenue values for each date code, and save as report.json along with README.md and extract.txt.
+Reproducible agent instructions: Fetch chart data, parse values, and generate report.json.

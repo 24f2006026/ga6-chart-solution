@@ -1,3 +1,3 @@
-# GA6 Question 2: The chart without a CSV
+# GA6 Chart Solution
 
-This repository contains the extracted report data for Question 2.
+Automated extraction for Question 2.
