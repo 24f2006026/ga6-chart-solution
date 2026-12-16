@@ -1,5 +1,5 @@
-Automated extraction instructions:
-1. Access the interactive chart URL provided in the question data.
-2. Parse the SVG / DOM elements or canvas data corresponding to each date code D01-D07.
-3. Map each date code to its corresponding whole-dollar integer revenue value.
-4. Output the JSON object containing 'assignment' and 'values' into report.json.
+Reproducible agent instructions:
+1. Access the interactive chart via the provided question link.
+2. Extract the assignment ID and map each date code (D01-D14) to its corresponding whole-dollar integer value.
+3. Save the resulting JSON structure containing 'assignment' and 'values' into report.json.
+4. Commit report.json, README.md, and extract.txt to the GitHub repository.
