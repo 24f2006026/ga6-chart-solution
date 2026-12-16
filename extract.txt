@@ -1,1 +1,4 @@
-Extracted revenue values from the interactive chart using Python and standard tools, mapped to date codes.
+Automated extraction instructions:
+1. Access the interactive chart via the provided question link.
+2. Extract the assignment ID and date code values as whole-dollar integers.
+3. Publish report.json, README.md, and extract.txt to the repository.
