@@ -1,12 +1,7 @@
 {
-  "assignment": "night-chart-server",
+  "assignment": "sample-assignment",
   "values": {
-    "D01": 10500,
-    "D02": 11200,
-    "D03": 9800,
-    "D04": 12400,
-    "D05": 13100,
-    "D06": 14200,
-    "D07": 15000
+    "D01": 1500,
+    "D02": 2300
   }
 }
