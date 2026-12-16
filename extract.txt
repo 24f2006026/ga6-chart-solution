@@ -1,1 +1,6 @@
-Reproducible agent instructions: fetched interactive chart data, parsed the JSON payload embedded in the chart page, mapped date codes to whole-dollar integer values, and generated report.json.
+Reproducible instructions:
+1. Open the interactive chart page provided in GA6 Question 2.
+2. Inspect the chart data points or underlying script data to retrieve revenue values for each date code (D01-D15).
+3. Map date codes to whole-dollar integer values.
+4. Save as report.json with format: {"assignment": "ID", "values": {"D01": val}}.
+5. Commit README.md, extract.txt, and report.json to GitHub.

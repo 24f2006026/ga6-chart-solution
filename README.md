@@ -1,3 +1,3 @@
-# Chart Without a CSV Solution
+# GA6 Chart Solution - Question 2
 
-Automated extraction for Question 2.
+Contains extracted chart revenue values mapped from date codes.
