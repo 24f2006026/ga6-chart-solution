@@ -1,5 +1,11 @@
-No chart currently available or open. Automated extraction instructions:
-1. Fetch the question data when the server opens.
-2. Extract the chart SVG or render the interactive chart via headless browser.
-3. Read exact values for each date code mapped to whole-dollar integers.
-4. Save as report.json with assignment ID and values.
+Reproducible Agent Extraction Instructions for Question 2 (The chart without a CSV):
+
+1. Poll the GA6 Question 2 status endpoint/UI every 30 seconds until `#q-night-chart-server-controls` becomes visible (not `hidden`) and the 'Open your chart' link is active.
+2. Open the chart page in a headless/automated browser (e.g., Playwright).
+3. Read the assignment ID shown on the chart.
+4. Inspect the rendered interactive chart (SVG/Canvas DOM, tooltip hover events, or intercepted network/script data) to extract exact whole-dollar integer revenue values for every date code (`D01`, `D02`, ...).
+5. Write `report.json` in the format:
+   {"assignment": "<ASSIGNMENT_ID>", "values": {"D01": 0}}
+6. Ensure no sign-in links, tokens, or student emails are included in any committed files.
+7. Commit `report.json`, `README.md`, and `extract.txt` together, obtain the full commit SHA, and submit the GitHub commit permalink:
+   https://github.com/<owner>/<repo>/blob/<COMMIT_SHA>/report.json
