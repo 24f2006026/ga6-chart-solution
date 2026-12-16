@@ -1,4 +1,4 @@
-1. Access the interactive chart via the provided question link.
-2. Extract exact revenue values for each date code.
-3. Format the output as a JSON object containing 'assignment' and 'values'.
-4. Publish 'report.json', 'README.md', and 'extract.txt' to the main branch.
+Reproducible instructions:
+1. Open the chart URL provided in GA6.
+2. Extract revenue values per date code.
+3. Save as JSON format to report.json along with README.md and extract.txt.
