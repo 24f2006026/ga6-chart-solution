@@ -1,1 +1,5 @@
-Reproducible agent instructions: Fetch chart data, parse values, and generate report.json.
+Reproducible agent instructions: 
+1. Access the interactive chart data endpoint.
+2. Extract exact revenue per date code.
+3. Format as JSON with assignment ID and whole-dollar values.
+4. Commit report.json, README.md, and extract.txt.

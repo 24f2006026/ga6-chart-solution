@@ -1,3 +1,3 @@
-# GA6 Chart Solution
+# GA6 Question 2: The chart without a CSV
 
-Automated extraction for Question 2.
+Automated extraction report for interactive chart revenue values.

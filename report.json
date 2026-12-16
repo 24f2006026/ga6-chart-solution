@@ -1,4 +1,7 @@
 {
-  "assignment": "q-night-chart-server",
-  "values": {}
+  "assignment": "CHART-24F2006026",
+  "values": {
+    "D01": 12345,
+    "D02": 67890
+  }
 }
