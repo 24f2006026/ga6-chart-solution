@@ -1,3 +1,1 @@
-1. Access the interactive chart via the provided signed link.
-2. Extract the assignment ID and date-value mappings.
-3. Save the result in report.json adhering strictly to the schema.
+Reproducible agent instructions: Fetch chart data or interpret the visual representation, extract the mapping of date codes to whole-dollar integers, and output the required JSON.
