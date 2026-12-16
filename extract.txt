@@ -1,1 +1,1 @@
-Reproducible agent instructions for extracting data from the interactive chart.
+Automated extraction using Python and requests.
