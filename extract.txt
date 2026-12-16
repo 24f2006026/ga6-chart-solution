@@ -1,4 +1,1 @@
-1. Access the interactive chart data endpoint.
-2. Extract revenue values for each date code.
-3. Format as a JSON object containing the assignment ID and date-value mapping.
-4. Commit report.json, README.md, and extract.txt to the main branch.
+Python script used to extract chart data and generate report.json.
