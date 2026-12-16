@@ -1,5 +1,5 @@
-Automated extraction instructions:
-1. Fetch interactive chart from protected endpoint using quizSign token.
-2. Parse SVG/Canvas data or DOM elements to retrieve revenue values for date codes.
-3. Map date codes (D01-D07) to whole-dollar integer values.
-4. Save output as report.json alongside README.md and extract.txt.
+Automated data extraction instructions:
+1. Access the chart data endpoint using the provided quiz sign.
+2. Parse the interactive chart DOM elements and SVG path data.
+3. Extract the revenue values mapped to date codes D01-D10.
+4. Format as required JSON object with assignment and values.
