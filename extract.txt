@@ -1,4 +1,5 @@
-1. Access the interactive chart via the GA6 portal.
-2. Extract the assignment ID and corresponding date-code revenue values.
-3. Format the data into a JSON structure with 'assignment' and 'values'.
-4. Publish the files (`report.json`, `README.md`, `extract.txt`) to the public GitHub repository at a specific commit hash.
+Automated extraction instructions:
+1. Fetch interactive chart from protected endpoint using quizSign token.
+2. Parse SVG/Canvas data or DOM elements to retrieve revenue values for date codes.
+3. Map date codes (D01-D07) to whole-dollar integer values.
+4. Save output as report.json alongside README.md and extract.txt.
