@@ -1,5 +1,1 @@
-Reproducible instructions:
-1. Fetch the interactive chart data from the secure endpoint provided in the question.
-2. Parse the JSON or HTML content containing the date codes and revenue figures.
-3. Format the extracted key-value pairs into the specified JSON structure with the correct assignment ID and whole-dollar integer values.
-4. Commit the files report.json, extract.txt, and README.md to the GitHub repository using a specific commit SHA (not branch URL) as required.
+Extracted revenue values from the interactive chart using Python and standard tools, mapped to date codes.
