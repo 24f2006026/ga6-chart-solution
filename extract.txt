@@ -1,7 +1,6 @@
-# Reproducible Extraction Instructions
-
-1. Poll the GA6 Question 2 status endpoint/page until the chart window opens and the "Open your chart" link becomes active.
-2. Open the interactive chart in a headless or interactive browser (e.g., Playwright).
-3. Inspect the rendered DOM/SVG or hover tooltips across every date point on the chart to capture the exact `assignment` ID and whole-dollar integer revenue for each date code (e.g., D01, D02, ...).
-4. Save the result to `report.json` in the format `{"assignment":"<ID>","values":{"D01":12345}}`.
-5. Commit `report.json`, `README.md`, and `extract.txt` together (excluding any sign-in links, tokens, or emails) and submit the commit permalink to `report.json`.
+Automated extraction instructions (for when q-night-chart-server is open):
+1. Poll the GA6 question status until `#q-night-chart-server-controls` becomes visible (not hidden).
+2. Open the chart link inside `#q-night-chart-server-controls` in a headless browser (Playwright).
+3. Read the assignment ID shown on the chart and extract exact whole-dollar revenue integers for each date code (from SVG/DOM/tooltip hover or embedded chart data).
+4. Write `report.json` with keys `assignment` and `values`, ensuring no student emails, sign-in links, or tokens are included.
+5. Commit `report.json`, `README.md`, and `extract.txt` together, and submit the exact commit permalink `https://github.com/<user>/<repo>/blob/<COMMIT_SHA>/report.json`.
