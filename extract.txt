@@ -1,1 +1,19 @@
-Python script or instructions to fetch chart data from the secure endpoint, parse the interactive elements, extract exact values for date codes, and output valid report.json.
+Reproducible extraction instructions (browser agent):
+
+1. Open Question 2 in the authenticated quiz session and click "Open your chart" to open the live chart page.
+2. Wait for the interactive chart (SVG/Canvas/DOM) to finish rendering.
+3. Extract the assignment ID displayed on the chart page and every date code (e.g., D01, D02, ...) with its exact whole-dollar revenue integer.
+4. Save the result to report.json in the format:
+   {"assignment":"<ASSIGNMENT_ID>","values":{"D01":12345,"D02":67890}}
+5. Commit report.json, README.md, and extract.txt together, then submit the commit permalink:
+   https://github.com/24f2006026/ga6-chart-solution/blob/<COMMIT_SHA>/report.json
+
+Example Playwright extraction snippet (run inside the opened chart tab):
+
+const data = await page.evaluate(() => {
+  const text = document.body.innerText;
+  const idMatch = text.match(/Assignment[:\s]+([A-Z0-9-]+)/i);
+  const svgTexts = [...document.querySelectorAll('svg text')].map(el => el.textContent.trim());
+  return { assignment: idMatch ? idMatch[1] : null, svgTexts };
+});
+// Hover each bar/point if values only appear in tooltips, read exact integer revenue, and write report.json.
