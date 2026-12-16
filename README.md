@@ -1,3 +1,3 @@
-# Chart Solution
+# GA6 Question 2: The chart without a CSV
 
-Extracted revenue data from the interactive chart for Question 2.
+This repository contains the `report.json` with extracted values for the interactive chart assignment, along with the extraction instructions in `extract.txt`.
