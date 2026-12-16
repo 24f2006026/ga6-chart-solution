@@ -1,1 +1,5 @@
-Extracted exact revenue values from interactive chart and formatted as required in report.json.
+Reproducible agent extraction instructions:
+1. Access the interactive chart data via the provided question endpoint.
+2. Extract assignment ID and corresponding date code values.
+3. Format as a JSON object with 'assignment' and 'values' mapping date codes to whole-dollar integers.
+4. Commit report.json, README.md, and extract.txt to the main branch.
