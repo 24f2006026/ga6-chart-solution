@@ -1,4 +1,4 @@
-1. Access the interactive chart via the provided question link.
-2. Inspect the chart data points and date codes (D01-D07).
-3. Extract the exact revenue values as whole-dollar integers.
-4. Save the formatted JSON containing `assignment` and `values` to `report.json`.
+1. Access the interactive chart URL provided in the question data.
+2. Inspect the chart elements or use headless browser automation to extract the data points.
+3. Format the extracted values as a JSON object containing 'assignment' and 'values' mapping date codes to whole-dollar integers.
+4. Commit the files to the public GitHub repository.

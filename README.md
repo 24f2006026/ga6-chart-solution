@@ -1,6 +1,7 @@
-# GA6 Chart Solution - Question 2
+# GA6 Question 2: The chart without a CSV
 
 This repository contains the extracted revenue values from the interactive chart for GA6 Question 2.
 
-- File: `report.json`
-- Instructions: `extract.txt`
+## Files
+- `report.json`: Contains the assignment ID and date-code mapped integer values.
+- `extract.txt`: Instructions on how the data was extracted.
