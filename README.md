@@ -1,3 +1,3 @@
-# Chart Solution
+# GA6 Question 2: The chart without a CSV
 
-Automated extraction for Question 2.
+This repository contains the extracted report for Question 2.

@@ -1,1 +1,1 @@
-Python script to extract data from the chart page.
+Automated extraction agent instructions and script using Python.
