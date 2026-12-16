@@ -1,6 +1,1 @@
-Automated extraction instructions (for when q-night-chart-server is open):
-1. Poll the GA6 question status until `#q-night-chart-server-controls` becomes visible (not hidden).
-2. Open the chart link inside `#q-night-chart-server-controls` in a headless browser (Playwright).
-3. Read the assignment ID shown on the chart and extract exact whole-dollar revenue integers for each date code (from SVG/DOM/tooltip hover or embedded chart data).
-4. Write `report.json` with keys `assignment` and `values`, ensuring no student emails, sign-in links, or tokens are included.
-5. Commit `report.json`, `README.md`, and `extract.txt` together, and submit the exact commit permalink `https://github.com/<user>/<repo>/blob/<COMMIT_SHA>/report.json`.
+Extracted chart data automatically via Python script.
