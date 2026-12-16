@@ -1,3 +1,3 @@
-# GA6 Chart Solution - Question 2
+# Chart Solution
 
-This repository contains the extracted revenue report for Question 2.
+Automated extraction for Question 2.

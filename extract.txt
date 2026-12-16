@@ -1,4 +1,1 @@
-Automated extraction instructions:
-1. Open the interactive chart.
-2. Extract the data points.
-3. Save as report.json.
+Python script to extract data from the chart page.
