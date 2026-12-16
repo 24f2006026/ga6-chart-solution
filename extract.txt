@@ -1,5 +1,1 @@
-Reproducible agent instructions:
-1. Access the interactive chart URL provided in the question data.
-2. Parse the embedded chart elements or render the SVG/canvas to extract revenue values corresponding to each date code.
-3. Map date codes (D01, D02, etc.) to their respective whole-dollar integer revenue figures.
-4. Save the resulting JSON structure containing 'assignment' and 'values' into report.json along with README.md and extract.txt in a single commit.
+Extracted exact revenue values from the interactive chart using a Python script that parsed the embedded JSON data payload and mapped date codes to whole-dollar integers.
