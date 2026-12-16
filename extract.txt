@@ -1,6 +1,6 @@
-Reproducible agent instructions for chart extraction:
-1. Open the interactive chart via the provided question data link.
-2. Extract the assignment ID and data points for each date code (D01-D10).
-3. Map date codes to whole-dollar integer revenues.
-4. Format as a JSON object with 'assignment' and 'values' fields.
-5. Save as report.json alongside README.md and extract.txt, commit, and submit the commit permalink.
+Reproducible Agent Instructions:
+1. Access the interactive chart via the provided dynamic token link.
+2. Extract the data points corresponding to date codes D01 through D07.
+3. Map each date code to its exact whole-dollar integer value.
+4. Save the output as a JSON file with 'assignment' and 'values' keys.
+5. Commit report.json, README.md, and extract.txt to the GitHub repository.
