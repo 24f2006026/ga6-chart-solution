@@ -1,10 +1,5 @@
-Reproducible extraction instructions:
-1. Open the interactive chart from Question 2 while the submission window is open.
-2. Inspect the rendered chart DOM/SVG or interactive tooltip data to obtain the exact `assignment` ID and whole-dollar integer revenue for every date code (e.g. D01, D02, ...).
-3. Save the result to `report.json` in the format:
-   {"assignment": "<ID>", "values": {"D01": 12345, "D02": 67890}}
-4. Commit `report.json`, `README.md`, and `extract.txt` together without any emails, tokens, or sign-in links, and submit the commit permalink to `report.json`.
-
-Python helper for parsing exported chart SVG/HTML:
-import json, re, xml.etree.ElementTree as ET
-# Parse SVG text/data attributes or embedded JSON from the saved chart HTML/SVG and write report.json.
+Reproducible agent instructions for extracting chart data:
+1. Open the interactive chart via the provided question link.
+2. Read the assignment ID and date/revenue points.
+3. Map date codes to whole-dollar integer values.
+4. Save as report.json alongside README.md and extract.txt.
