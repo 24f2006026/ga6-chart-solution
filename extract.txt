@@ -1,4 +1,4 @@
-1. Access the interactive chart URL provided in the question data.
-2. Inspect the chart elements or use headless browser automation to extract the data points.
-3. Format the extracted values as a JSON object containing 'assignment' and 'values' mapping date codes to whole-dollar integers.
-4. Commit the files to the public GitHub repository.
+1. Access the interactive chart via the provided link in GA6.
+2. Inspect the DOM elements or SVG/Canvas elements to retrieve the exact revenue values associated with each date code.
+3. Format the extracted values as a JSON object with 'assignment' and 'values' fields.
+4. Commit report.json, README.md, and extract.txt together to the GitHub repository.
