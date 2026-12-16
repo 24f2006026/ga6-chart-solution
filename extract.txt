@@ -1,5 +1,1 @@
-Reproducible extraction instructions:
-1. Open the interactive chart from Question 2.
-2. Inspect the rendered chart DOM / SVG / embedded script data (or hover over each data point tooltip) to read the assignment ID and the exact whole-dollar revenue for every date code (e.g., D01, D02, ...).
-3. Record the values as whole-dollar integers in report.json under {"assignment": "...", "values": {"D01": ...}}.
-4. Verify no sign-in links, tokens, or student emails are included in any committed file.
+Automated script to fetch chart data and generate report.json.
