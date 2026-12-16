@@ -1,4 +1,4 @@
-1. Access the interactive chart via the provided question link.
-2. Extract exact revenue values for each date code.
-3. Format as a JSON object with assignment ID and values mapping.
-4. Commit report.json, README.md, and extract.txt to the repository.
+1. Access the interactive chart data endpoint.
+2. Extract revenue values for each date code.
+3. Format as a JSON object containing the assignment ID and date-value mapping.
+4. Commit report.json, README.md, and extract.txt to the main branch.
