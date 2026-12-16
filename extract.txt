@@ -1,4 +1,3 @@
-Automated extraction instructions:
-1. Access the interactive chart via quiz data endpoint.
-2. Parse data points corresponding to date codes.
-3. Save mapped values into report.json alongside README.md and extract.txt.
+1. Access the interactive chart via the provided signed link.
+2. Extract the assignment ID and date-value mappings.
+3. Save the result in report.json adhering strictly to the schema.
