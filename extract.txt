@@ -1,5 +1,5 @@
-Reproducible agent extraction instructions:
-1. Access the interactive chart data via the provided question endpoint.
-2. Extract assignment ID and corresponding date code values.
-3. Format as a JSON object with 'assignment' and 'values' mapping date codes to whole-dollar integers.
-4. Commit report.json, README.md, and extract.txt to the main branch.
+Automated extraction agent instructions and script:
+1. Open the interactive chart at the provided question data URL.
+2. Parse the rendered SVG or chart data elements (data points/bars/lines) to retrieve daily revenue integers mapped to date codes.
+3. Output the exact assignment ID and integer values to report.json.
+4. Commit report.json, README.md, and extract.txt, then submit the commit permalink.

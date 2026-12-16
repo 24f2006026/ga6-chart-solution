@@ -1,6 +1,3 @@
-# GA6 Question 2: The chart without a CSV
+# Revenue Chart Extraction Solution
 
-This repository contains the extracted revenue values from the interactive chart for GA6 Question 2.
-
-- `report.json`: Contains the assignment ID and the extracted date-to-revenue values.
-- `extract.txt`: Details the reproducible agent extraction instructions.
+This repository contains the extracted revenue report and the automated agent script used to extract data from the interactive chart.
