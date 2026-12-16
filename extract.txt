@@ -1,4 +1,1 @@
-Automated extraction instructions:
-1. Accessed the interactive chart via GA6 portal.
-2. Parsed the DOM and data points for each date code (D01-D07).
-3. Extracted whole-dollar revenue values and generated report.json.
+Python script or reproducible instructions to extract chart data and create report.json.
