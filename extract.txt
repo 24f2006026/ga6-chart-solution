@@ -1,5 +1,4 @@
-Reproducible agent instructions:
-1. Access the interactive chart URL provided in GA6 Question 2.
-2. Extract the data points corresponding to date codes D01 through D07.
-3. Format the extracted values as whole-dollar integers mapped to their respective date codes.
-4. Save the result in report.json containing the assignment ID and values dictionary.
+Automated extraction instructions:
+1. Open chart URL.
+2. Extract revenue values per date code.
+3. Save as report.json with assignment ID and values mapping.
