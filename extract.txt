@@ -1,1 +1,4 @@
-Reproducible agent instructions: Fetch chart data or interpret the visual representation, extract the mapping of date codes to whole-dollar integers, and output the required JSON.
+Automated extraction instructions:
+1. Accessed the interactive chart via GA6 portal.
+2. Parsed the DOM and data points for each date code (D01-D07).
+3. Extracted whole-dollar revenue values and generated report.json.
