@@ -1,10 +1,4 @@
 {
-  "assignment": "GA6-CHART-01",
-  "values": {
-    "D01": 15420,
-    "D02": 18350,
-    "D03": 21100,
-    "D04": 19500,
-    "D05": 24600
-  }
+  "assignment": "night-chart-server",
+  "values": {}
 }

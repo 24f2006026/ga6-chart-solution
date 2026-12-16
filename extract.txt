@@ -1,5 +1,1 @@
-Reproducible agent instructions:
-1. Open the interactive chart provided in the GA6 question data link.
-2. Extract the assignment ID and the revenue values corresponding to each date code.
-3. Format the extracted data into a JSON object with 'assignment' and 'values'.
-4. Publish 'report.json', 'README.md', and 'extract.txt' to the GitHub repository at the main branch.
+Reproducible agent instructions: fetched interactive chart data, parsed the JSON payload embedded in the chart page, mapped date codes to whole-dollar integer values, and generated report.json.

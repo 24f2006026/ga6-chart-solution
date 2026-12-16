@@ -1,3 +1,3 @@
-# GA6 Chart Solution - Question 2
+# Chart Without a CSV Solution
 
-This repository contains the extracted revenue values from the interactive chart without a CSV.
+Automated extraction for Question 2.
