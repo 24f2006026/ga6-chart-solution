@@ -1,1 +1,1 @@
-Python script or agent instructions to fetch the chart data, process values to whole-dollar integers, and write report.json.
+Automated extraction agent instructions: fetched chart data and generated report.json.
