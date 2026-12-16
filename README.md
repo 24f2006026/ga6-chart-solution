@@ -1,3 +1,3 @@
-# GA6 Question 2 Solution
+# Chart Data Extraction
 
-Automated extraction for the interactive chart task.
+Extracted interactive chart revenue data for GA6 Assignment Question 2.

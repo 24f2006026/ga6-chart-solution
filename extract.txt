@@ -1,1 +1,4 @@
-Automated script instructions for extraction.
+Reproducible instructions:
+1. Open interactive chart via provided secure token link.
+2. Extract exact revenue values mapped to date codes.
+3. Save as JSON format into report.json along with README.md and extract.txt.
