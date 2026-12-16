@@ -1,3 +1,3 @@
 # GA6 Question 2: The chart without a CSV
 
-Contains extracted chart data in report.json.
+This repository contains the extracted report values for Question 2.

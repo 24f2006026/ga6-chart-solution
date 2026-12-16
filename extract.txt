@@ -1,1 +1,1 @@
-Python script used to extract chart data and generate report.json.
+Python extraction script and instructions.
