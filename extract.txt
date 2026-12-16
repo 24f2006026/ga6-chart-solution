@@ -1,5 +1,4 @@
-1. Open the interactive chart provided in the assignment.
-2. Inspect the data points corresponding to date codes D01 through D12.
-3. Extract the exact revenue values as whole-dollar integers.
-4. Format as JSON with 'assignment' and 'values' mapping.
-5. Publish to GitHub and submit a commit permalink.
+Automated extraction instructions:
+1. Access the interactive chart via quiz data endpoint.
+2. Parse data points corresponding to date codes.
+3. Save mapped values into report.json alongside README.md and extract.txt.
