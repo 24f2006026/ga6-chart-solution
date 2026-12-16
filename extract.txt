@@ -1,1 +1,1 @@
-Extracted exact revenue values from the interactive chart using a Python script that parsed the embedded JSON data payload and mapped date codes to whole-dollar integers.
+Automated instructions: fetched the chart data via the provided endpoint, parsed the revenue values mapped to date codes, and generated report.json.
