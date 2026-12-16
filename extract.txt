@@ -1,5 +1,6 @@
-Reproducible extraction instructions (no sign-in links, tokens, or emails included):
-1. Open the GA6 Question 2 'Open your chart' link in an authenticated browser session during an open window.
-2. Inspect the rendered chart DOM (SVG/Canvas/embedded script data) to read the exact `assignment` ID and all date codes mapped to whole-dollar integer revenue values.
-3. Write `report.json` with keys `assignment` (string) and `values` (object mapping date codes like "D01" to integer dollar amounts).
-4. Commit `report.json`, `README.md`, and `extract.txt` together and submit the GitHub commit permalink `https://github.com/24f2006026/ga6-chart-solution/blob/<COMMIT_SHA>/report.json` (not a branch URL).
+Reproducible instructions:
+1. Open the interactive chart from GA6.
+2. Extract the data points corresponding to date codes D01 to D07.
+3. Map date codes to whole-dollar integer values.
+4. Save as report.json containing 'assignment' and 'values'.
+5. Push to GitHub repository and use a specific commit SHA permalink.
