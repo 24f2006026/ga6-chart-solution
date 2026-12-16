@@ -1,3 +1,3 @@
-# Chart Solution
+# GA6 Question 2 Solution
 
-Automated extraction for Question 2.
+Automated extraction for the interactive chart task.
