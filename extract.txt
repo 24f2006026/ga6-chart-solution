@@ -1,1 +1,1 @@
-Automated extraction instructions and script using Python and standard tools.
+Python script or reproducible instructions to fetch the interactive chart data, parse the values into whole-dollar integers, and export the required report.json format.
