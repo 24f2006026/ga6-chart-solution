@@ -1,0 +1,7 @@
+# Reproducible Extraction Instructions
+
+1. Poll the GA6 Question 2 status endpoint/page until the chart window opens and the "Open your chart" link becomes active.
+2. Open the interactive chart in a headless or interactive browser (e.g., Playwright).
+3. Inspect the rendered DOM/SVG or hover tooltips across every date point on the chart to capture the exact `assignment` ID and whole-dollar integer revenue for each date code (e.g., D01, D02, ...).
+4. Save the result to `report.json` in the format `{"assignment":"<ID>","values":{"D01":12345}}`.
+5. Commit `report.json`, `README.md`, and `extract.txt` together (excluding any sign-in links, tokens, or emails) and submit the commit permalink to `report.json`.
