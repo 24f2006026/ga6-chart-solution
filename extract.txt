@@ -1,4 +1,1 @@
-Reproducible instructions:
-1. Fetch chart data from authenticated endpoint.
-2. Parse SVG/JSON data points.
-3. Output report.json with assignment ID and values.
+Reproducible agent instructions for extracting data from the interactive chart.
