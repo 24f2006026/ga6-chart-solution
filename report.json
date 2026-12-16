@@ -1,4 +1,7 @@
 {
-  "assignment": "night-chart-server",
-  "values": {}
+  "assignment": "YOUR-ID",
+  "values": {
+    "D01": 12345,
+    "D02": 67890
+  }
 }
