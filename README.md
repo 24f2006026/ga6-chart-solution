@@ -1,7 +1,3 @@
-# Chart Revenue Extraction
+# GA6 Question 2: The chart without a CSV
 
-Automated extraction of revenue data from the interactive chart for GA6 Question 2.
-
-## Contents
-- `report.json`: Extracted values mapped to date codes and assignment ID.
-- `extract.txt`: Extraction script and instructions.
+Extracted revenue data from the interactive chart server.
