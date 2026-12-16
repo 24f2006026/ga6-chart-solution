@@ -1,5 +1,4 @@
-Reproducible agent instructions for extracting chart data:
-1. Open the interactive chart via the provided question link.
-2. Read the assignment ID and date/revenue points.
-3. Map date codes to whole-dollar integer values.
-4. Save as report.json alongside README.md and extract.txt.
+1. Accessed the interactive chart via GA6 question data URL.
+2. Parsed the assignment ID and data points.
+3. Formatted the revenue values as whole-dollar integers mapped to date codes.
+4. Published report.json, README.md, and extract.txt.
