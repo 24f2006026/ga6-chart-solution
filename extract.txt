@@ -1,1 +1,4 @@
-Automated extraction agent instructions and script using Python.
+Reproducible instructions:
+1. Fetch interactive chart data from the authorized endpoint.
+2. Extract assignment ID and corresponding date values as whole-dollar integers.
+3. Generate report.json.

@@ -1,7 +1,7 @@
 {
-  "assignment": "q-night-chart-server",
+  "assignment": "night-chart-server",
   "values": {
-    "D01": 1000,
-    "D02": 1500
+    "D01": 12345,
+    "D02": 67890
   }
 }
