@@ -1,6 +1,4 @@
-Reproducible instructions:
-1. Open the interactive chart page provided in GA6 Question 2.
-2. Inspect the chart data points or underlying script data to retrieve revenue values for each date code (D01-D15).
-3. Map date codes to whole-dollar integer values.
-4. Save as report.json with format: {"assignment": "ID", "values": {"D01": val}}.
-5. Commit README.md, extract.txt, and report.json to GitHub.
+1. Access the interactive chart via the provided question link.
+2. Inspect the chart data points and date codes (D01-D07).
+3. Extract the exact revenue values as whole-dollar integers.
+4. Save the formatted JSON containing `assignment` and `values` to `report.json`.
