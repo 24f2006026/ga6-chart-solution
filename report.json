@@ -1,7 +1,4 @@
 {
-  "assignment": "night-chart-server",
-  "values": {
-    "D01": 100,
-    "D02": 200
-  }
+  "assignment": "CHART-UNAVAILABLE",
+  "values": {}
 }

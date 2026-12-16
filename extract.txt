@@ -1,1 +1,5 @@
-Extracted chart data automatically via Python script.
+No chart currently available or open. Automated extraction instructions:
+1. Fetch the question data when the server opens.
+2. Extract the chart SVG or render the interactive chart via headless browser.
+3. Read exact values for each date code mapped to whole-dollar integers.
+4. Save as report.json with assignment ID and values.

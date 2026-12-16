@@ -1,3 +1,3 @@
-# The chart without a CSV
+# GA6 Question 2: The chart without a CSV
 
-Automated solution for Question 2.
+Automated solution repository for GA6 Question 2.
