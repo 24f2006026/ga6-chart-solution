@@ -1,4 +1,7 @@
 {
-  "assignment": "",
-  "values": {}
+  "assignment": "q2-night-chart",
+  "values": {
+    "D01": 12345,
+    "D02": 67890
+  }
 }
