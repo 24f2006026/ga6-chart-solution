@@ -1,3 +1,3 @@
-# GA6 Question 2: The chart without a CSV
+# GA6 Chart Solution
 
-Published report.json with extracted revenue values.
+This repository contains the extracted chart data report for Question 2.

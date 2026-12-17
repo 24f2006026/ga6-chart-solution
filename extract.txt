@@ -1,1 +1,4 @@
-Extracted chart data using automated headless browser agent and parsed the revenue values into report.json.
+Reproducible instructions:
+1. Open the interactive chart page.
+2. Extract exact revenue values mapped to date codes.
+3. Save as report.json with the correct assignment ID.
