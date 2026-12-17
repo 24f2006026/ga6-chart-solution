@@ -1,3 +1,3 @@
-# GA6 Question 2: The chart without a CSV
+# Chart Solution
 
-This repository contains the extracted interactive chart data as required by the assignment.
+Automated solution for Question 2: The chart without a CSV.

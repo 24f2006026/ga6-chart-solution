@@ -1,4 +1,1 @@
-Automated extraction instructions:
-1. Access the interactive chart endpoint securely.
-2. Parse all date codes and corresponding revenue values.
-3. Output the exact structure to report.json.
+Reproducible agent instructions: Extracted values from the interactive chart SVG/HTML payload and formatted into report.json.
