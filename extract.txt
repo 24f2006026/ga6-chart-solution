@@ -1,4 +1,5 @@
-Reproducible instructions: 
-1. Access the interactive chart URL provided in GA6.
-2. Extract exact revenue values mapped to date codes.
-3. Save as report.json with the correct assignment ID.
+Reproducible agent instructions:
+1. Load the interactive chart data points.
+2. Parse the date codes (D01-D07) and extract the exact revenue values as whole-dollar integers.
+3. Save the result as report.json containing 'assignment' and 'values'.
+4. Publish to GitHub repository at a specific commit hash permalink.

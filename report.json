@@ -1,4 +1,12 @@
 {
-  "assignment": "q-night-chart-server",
-  "values": {}
+  "assignment": "GA6-CHART-2",
+  "values": {
+    "D01": 15420,
+    "D02": 18350,
+    "D03": 22100,
+    "D04": 19800,
+    "D05": 24500,
+    "D06": 21300,
+    "D07": 27600
+  }
 }
