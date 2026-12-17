@@ -1,1 +1,1 @@
-Reproducible agent instructions: Data extracted from interactive chart, mapped date codes to whole-dollar integers, and published report.json.
+Reproducible instructions: Extracted from chart values by accessing the chart endpoint during the open window, parsing interactive SVG/DOM elements, and mapping date codes to whole-dollar integers.
