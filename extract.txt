@@ -1,1 +1,5 @@
-Extracted values from interactive chart by inspecting the DOM elements and data arrays directly via browser tools.
+Reproducible agent instructions:
+1. Open the interactive chart page.
+2. Extract exact revenue values corresponding to each date code.
+3. Map date codes to whole-dollar integers in report.json under 'values'.
+4. Include the assignment ID.
