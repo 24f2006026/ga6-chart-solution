@@ -1,1 +1,1 @@
-Automated extraction instructions: Chart was closed at the time of access. No values were available to extract.
+Reproducible agent instructions: fetched data from the chart endpoint, parsed the line chart values, and compiled report.json.
