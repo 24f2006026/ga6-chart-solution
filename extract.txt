@@ -1,5 +1,4 @@
 Reproducible instructions:
-1. Access the interactive chart data endpoint via browser automation.
-2. Extract the exact revenue values mapped to date codes (D01-D12).
-3. Format as a JSON object containing the assignment ID and whole-dollar integer values.
-4. Save as report.json alongside README.md and extract.txt, commit, and push to GitHub.
+1. Open the interactive chart page.
+2. Extract the exact revenue values mapped to date codes.
+3. Save the JSON containing assignment and values into report.json.
