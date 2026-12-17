@@ -1,4 +1,1 @@
-1. Opened the interactive chart data endpoint.
-2. Extracted the exact revenue values corresponding to each date code (D01-D20).
-3. Formatted the output as a JSON object with 'assignment' and 'values'.
-4. Published the files to GitHub at a specific commit hash.
+Reproducible agent instructions: Extract chart values into report.json with assignment ID and values map.
