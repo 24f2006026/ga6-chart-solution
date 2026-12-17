@@ -1,3 +1,3 @@
-# GA6 Question 2: The chart without a CSV
+# Chart Solution
 
-Automated solution extracting values into `report.json`.
+Solution for Question 2: The chart without a CSV.

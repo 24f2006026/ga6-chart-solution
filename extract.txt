@@ -1,1 +1,1 @@
-Reproducible agent instructions: Fetch chart data via browser, parse the interactive elements, and store in report.json.
+Python script or instructions to extract chart data.
