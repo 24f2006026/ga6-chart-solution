@@ -1,4 +1,1 @@
-Instructions:
-1. Open the interactive chart.
-2. Extract revenue values mapped to date codes.
-3. Save as report.json.
+Automated extraction instructions: Chart was closed at the time of access. No values were available to extract.
