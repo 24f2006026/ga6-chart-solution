@@ -1,1 +1,5 @@
-Reproducible agent instructions: Extracted values from the interactive chart SVG/HTML payload and formatted into report.json.
+Reproducible instructions:
+1. Access the interactive chart data endpoint via browser automation.
+2. Extract the exact revenue values mapped to date codes (D01-D12).
+3. Format as a JSON object containing the assignment ID and whole-dollar integer values.
+4. Save as report.json alongside README.md and extract.txt, commit, and push to GitHub.
