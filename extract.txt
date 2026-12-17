@@ -1,4 +1,4 @@
-Reproducible instructions:
-1. Open the interactive chart page.
-2. Extract exact revenue values mapped to date codes.
-3. Save as report.json with the correct assignment ID.
+1. Access the interactive chart via the GA6 portal.
+2. Extract the exact whole-dollar integer values mapped to each date code.
+3. Construct report.json with the corresponding assignment ID and values.
+4. Commit all files (report.json, README.md, extract.txt) to the repository.
