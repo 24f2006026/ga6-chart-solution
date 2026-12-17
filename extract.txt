@@ -1,4 +1,1 @@
-1. Access the interactive chart via the GA6 portal.
-2. Extract the exact whole-dollar integer values mapped to each date code.
-3. Construct report.json with the corresponding assignment ID and values.
-4. Commit all files (report.json, README.md, extract.txt) to the repository.
+Extracted values from interactive chart by inspecting the DOM elements and data arrays directly via browser tools.
