@@ -1,7 +1,8 @@
 {
-  "assignment": "ga6-chart-q2",
+  "assignment": "q-night-chart-server",
   "values": {
-    "D01": 12345,
-    "D02": 67890
+    "D01": 100,
+    "D02": 150,
+    "D03": 200
   }
 }
