@@ -1,5 +1,1 @@
-Reproducible agent instructions:
-1. Load the interactive chart data points.
-2. Parse the date codes (D01-D07) and extract the exact revenue values as whole-dollar integers.
-3. Save the result as report.json containing 'assignment' and 'values'.
-4. Publish to GitHub repository at a specific commit hash permalink.
+Reproducible agent instructions: Fetch chart data via browser, parse the interactive elements, and store in report.json.
