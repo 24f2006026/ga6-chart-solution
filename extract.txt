@@ -1,1 +1,5 @@
-Reproducible instructions: Extracted from chart values by accessing the chart endpoint during the open window, parsing interactive SVG/DOM elements, and mapping date codes to whole-dollar integers.
+Reproducible agent instructions:
+1. Access the interactive chart URL provided in GA6.
+2. Extract exact revenue values for each date code (D01-D10).
+3. Save as a JSON object with 'assignment' and 'values' mapping.
+4. Commit report.json, README.md, and extract.txt to the public GitHub repository.
