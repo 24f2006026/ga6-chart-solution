@@ -1,4 +1,4 @@
-Reproducible instructions:
-1. Open the interactive chart page.
-2. Extract the exact revenue values mapped to date codes.
-3. Save the JSON containing assignment and values into report.json.
+1. Access the interactive chart URL provided.
+2. Extract revenue values for each date code.
+3. Format as a JSON object with 'assignment' and 'values'.
+4. Publish 'report.json', 'README.md', and 'extract.txt'.
