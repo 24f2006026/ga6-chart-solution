@@ -1,5 +1,5 @@
 Automated extraction instructions:
-1. Access the interactive chart URL during an open window.
-2. Extract date codes and corresponding whole-dollar revenue values.
-3. Format as a JSON object with 'assignment' and 'values'.
-4. Commit to GitHub and submit the permalink.
+1. Access the interactive chart at odd hours when the window opens.
+2. Extract exact revenue values mapped to date codes.
+3. Save as a JSON object with 'assignment' and 'values'.
+4. Publish report.json, README.md, and extract.txt to GitHub.
