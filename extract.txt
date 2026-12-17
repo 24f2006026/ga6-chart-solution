@@ -1,5 +1,5 @@
 Reproducible agent instructions:
-1. Open the interactive chart page.
-2. Extract exact revenue values corresponding to each date code.
-3. Map date codes to whole-dollar integers in report.json under 'values'.
-4. Include the assignment ID.
+1. Open interactive chart URL
+2. Extract data points for each date code
+3. Save as JSON with 'assignment' and 'values'
+4. Commit and push to main branch
