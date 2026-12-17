@@ -1,4 +1,1 @@
-1. Access the interactive chart provided in the GA6 question.
-2. Extract revenue values for each date code (D01 through D20).
-3. Map date codes to their corresponding whole-dollar integer values.
-4. Save the formatted output to `report.json`.
+Reproducible agent instructions: Data extracted from interactive chart, mapped date codes to whole-dollar integers, and published report.json.
