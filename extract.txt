@@ -1,4 +1,5 @@
-1. Access the interactive chart URL provided.
-2. Extract revenue values for each date code.
-3. Format as a JSON object with 'assignment' and 'values'.
-4. Publish 'report.json', 'README.md', and 'extract.txt'.
+Reproducible agent instructions:
+1. Access the interactive chart URL provided in the question data.
+2. Extract the data points corresponding to date codes D01 through D10.
+3. Map each date code to its exact whole-dollar integer revenue.
+4. Save the result in report.json containing the assignment ID and values dictionary.
