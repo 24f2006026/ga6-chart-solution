@@ -1,4 +1,4 @@
-Automated extraction instructions:
-1. Open the interactive chart via /questionData endpoint.
-2. Parse the embedded JSON/SVG or render canvas to extract date codes (D01-D07) and revenue values.
-3. Save as report.json with format {"assignment": "...", "values": {"D01": ...}}.
+1. Opened the interactive chart data endpoint.
+2. Extracted the exact revenue values corresponding to each date code (D01-D20).
+3. Formatted the output as a JSON object with 'assignment' and 'values'.
+4. Published the files to GitHub at a specific commit hash.
