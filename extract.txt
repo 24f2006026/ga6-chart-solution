@@ -1,4 +1,4 @@
-1. Access the interactive chart via the provided link in GA6.
-2. Inspect the DOM elements or SVG/Canvas elements to retrieve the exact revenue values associated with each date code.
-3. Format the extracted values as a JSON object with 'assignment' and 'values' fields.
-4. Commit report.json, README.md, and extract.txt together to the GitHub repository.
+Automated extraction instructions:
+1. Access the interactive chart endpoint securely.
+2. Parse all date codes and corresponding revenue values.
+3. Output the exact structure to report.json.
