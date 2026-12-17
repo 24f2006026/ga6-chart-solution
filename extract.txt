@@ -1,1 +1,4 @@
-Python script or instructions to extract chart data.
+Instructions:
+1. Open the interactive chart.
+2. Extract revenue values mapped to date codes.
+3. Save as report.json.
