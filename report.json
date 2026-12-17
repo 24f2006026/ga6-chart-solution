@@ -1,8 +1,4 @@
 {
-  "assignment": "night-chart-line-0",
-  "values": {
-    "D01": 100,
-    "D02": 150,
-    "D03": 200
-  }
+  "assignment": "line",
+  "values": {}
 }

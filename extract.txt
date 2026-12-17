@@ -1,1 +1,5 @@
-Reproducible agent instructions: fetched data from the chart endpoint, parsed the line chart values, and compiled report.json.
+Automated extraction instructions:
+1. Access the interactive chart URL during an open window.
+2. Extract date codes and corresponding whole-dollar revenue values.
+3. Format as a JSON object with 'assignment' and 'values'.
+4. Commit to GitHub and submit the permalink.

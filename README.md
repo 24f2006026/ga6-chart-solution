@@ -1,3 +1,3 @@
 # GA6 Question 2: The chart without a CSV
 
-Contains the extracted `report.json` and extraction instructions in `extract.txt`.
+This repository contains the extracted data report for Question 2.
